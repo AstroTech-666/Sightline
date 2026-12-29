@@ -94,12 +94,10 @@ python run.py --cli      # terminal scoreboard only
 ## 🖼️ Screens
 
 ### scoreboard
-![VALORANT live scoreboard showing ranks, RR, K/D, win rate, and party detection]
-(docs/screenshots/screen.png)
+![VALORANT live scoreboard showing ranks, RR, K/D, win rate, and party detection](docs/screenshots/screen.png)
 
 ### Player profile
-![VALORANT player profile with match history, stats, and skin inventory]
-(docs/screenshots/profile.png)
+![VALORANT player profile with match history, stats, and skin inventory](docs/screenshots/profile.png)
 
 ### ASCII chat-art studio — gallery & creator
 ![VALORANT ASCII chat-art studio gallery](docs/screenshots/ascii-gallery.png)
